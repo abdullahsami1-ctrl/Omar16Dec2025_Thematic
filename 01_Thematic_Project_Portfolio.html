@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Assistive Technology for All</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobile friendly -->
+  <style>
+    html {
+      scroll-padding-top: 190px; /* Prevent sticky header from covering anchor targets */
+    }
+
+    body { 
+      font-family: Arial; 
+      margin: 0; 
+      background: #f4f4f4; 
+      transition: background 0.5s, color 0.5s; 
+      padding-top: 190px; 
+    }
+
+    #topbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #222;
+      color: #fff;
+      z-index: 9999;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      animation: slideDown 1s ease-out;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    header { text-align: center; padding: 20px; }
+    nav { background: #444; text-align: center; padding: 10px; }
+
+    nav a {
+      color: white; 
+      margin: 15px; 
+      text-decoration: none; 
+      font-weight: bold; 
+      transition: color 0.3s;
+      display: inline-block;
+    }
+
+    nav a:hover { 
+      text-decoration: underline; 
+      color: orange; 
+    }
+
+    section { 
+      padding: 50px; 
+      max-width: 1000px; 
+      margin: auto; 
+      background: white; 
+      margin-top: 20px; 
+      border-radius: 10px; 
+    }
+
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+    }
+
+    th, td { 
+      padding: 10px; 
+      border: 1px solid #ddd; 
+      text-align: center; 
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      color: orange;
+      text-decoration: underline;
+    }
+
+    textarea, input, select { 
+      width: 100%; 
+      padding: 10px; 
+      margin-top: 10px; 
+    }
+
+    input[type=submit] { 
+      background: green; 
+      color: white; 
+      font-weight: bold; 
+      cursor: pointer; 
+      border: none;
+      border-radius: 5px;
+    }
+
+    progress { width: 100%; height: 20px; }
+
+    blockquote { 
+      font-style: italic; 
+      color: #555; 
+      border-left: 5px solid #ccc; 
+      padding-left: 10px; 
+    }
+
+    .dark-mode { background: #222; color: #eee; }
+    .dark-mode section { background: #333; color: #eee; }
+	
+    h1, h2, h3 { animation: fadeIn 2s ease-in; }
+
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+    /* Mobile Friendly Nav */
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+    }
+	footer {
+  background-color: #f4f4f4;
+  color: #000;
+  border-top: 1px solid #ccc;
+}
+
+.dark-mode footer {
+  background-color: #333;
+  color: #eee;
+}
+
+	.
+  </style>
+</head>
+<body>
+
+<div id="topbar">
+  <header>
+    <h1><strong>Assistive Technology for All</strong></h1>
+    <p><b>Make the world better with technology</b></p>
+    <button onclick="toggleDarkMode()" style="padding:10px; background:orange; color:white; border:none; cursor:pointer; border-radius:5px;">Toggle Dark / Light Mode</button>
+  </header>
+
+  
+</div>
+
+
+<section id="My Projects" >
+  <h1>My presentation showcases two projects</h1><br>
+  <hr>
+  <br>
+  <h2><b>Smart Feeder</b></h2> <a href="https://rawcdn.githack.com/abdullahsami1-ctrl/Omar16Dec2025_PetFeederHTML/1d4e83ea1f25fdee3d4f807637b48131828a90d1/02a_Automated_pet%20feeder.html"><b> Click here </b></a> <br>
+  <hr>
+  <br>
+  <h2><b>Smart Sight</b></h2> <a href="https://rawcdn.githack.com/abdullahsami1-ctrl/Omar16Dec2025_GlassHTML/7131b57c74d8a08993e30a3125c063c42390439a/03a_Glasses.html"><b> Click here </b> </a><br><hr>
+  
+
+  
+</section>
+
+<footer>
+  <div style="padding:10px; text-align:center;" id="footerContent">
+    <p>© All rights reserved</p>
+    <p><strong>By: Md Omar Abdullah, VII A</strong></p>
+  </div>
+</footer>
+
+<script>
+  function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+  }
+</script>
+
+</body>
+</html>
